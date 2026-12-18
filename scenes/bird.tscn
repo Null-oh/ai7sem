@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://co7cxvu76eppq"]
+
+[ext_resource type="Script" uid="uid://nulb68icat1o" path="res://scripts/bird.gd" id="1_3po83"]
+[ext_resource type="Texture2D" uid="uid://cu1r18unht78t" path="res://img/bird.png" id="2_hq4t0"]
+[ext_resource type="Texture2D" uid="uid://cm7van3ngjjf2" path="res://img/shadow.png" id="2_twsrt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vqba7"]
+radius = 18.681541
+
+[node name="Bird" type="Node2D" unique_id=158178759]
+script = ExtResource("1_3po83")
+
+[node name="shadow" type="Sprite2D" parent="." unique_id=1199609485]
+texture_filter = 1
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_twsrt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1272457895]
+texture_filter = 1
+texture = ExtResource("2_hq4t0")
+offset = Vector2(0, -64)
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=1393829670]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=8743105]
+shape = SubResource("CircleShape2D_vqba7")
+
+[connection signal="body_entered" from="Sprite2D/Area2D" to="." method="_on_area_2d_body_entered"]

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://d076sooxfci88"
+path="res://.godot/imported/nine-two.dialogue-f6c051d8b2677de2e1e8e9a27401a42c.tres"
+
+[deps]
+
+source_file="res://second_half/nine-two.dialogue"
+dest_files=["res://.godot/imported/nine-two.dialogue-f6c051d8b2677de2e1e8e9a27401a42c.tres"]
+
+[params]
+
+defaults=true

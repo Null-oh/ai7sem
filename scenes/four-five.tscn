@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c604s6o7d6v4o"]
+
+[ext_resource type="PackedScene" uid="uid://c7dclychy2f4k" path="res://scenes/tiles.tscn" id="1_m4lia"]
+[ext_resource type="Script" uid="uid://bnrlarj8g30w2" path="res://scripts/four_five.gd" id="1_tvjle"]
+[ext_resource type="PackedScene" uid="uid://bppt07e07my1l" path="res://scenes/player.tscn" id="2_5utn1"]
+[ext_resource type="Texture2D" uid="uid://brnqkswi370hr" path="res://assets/diagrams/04.png" id="2_r7mlw"]
+[ext_resource type="PackedScene" uid="uid://co7cxvu76eppq" path="res://scenes/bird.tscn" id="3_5utn1"]
+[ext_resource type="PackedScene" uid="uid://bftiw7elp6dbl" path="res://scenes/hud.tscn" id="4_2yc3t"]
+
+[node name="FourFive" type="Node2D" unique_id=280387788]
+script = ExtResource("1_tvjle")
+diagram_res = ExtResource("2_r7mlw")
+
+[node name="tiles" parent="." unique_id=1656870880 instance=ExtResource("1_m4lia")]
+layer_0/tile_data = PackedInt32Array(-196614, 196609, 3, -196613, 196609, 3, -196612, 196609, 3, -196611, 196609, 3, -196610, 196609, 3, -196609, 196609, 3, -262144, 196609, 3, -262143, 196609, 3, -262142, 196609, 3, -262141, 196609, 3, -262140, 196609, 3, -262139, 196609, 3, 262138, 196609, 3, 196602, 196609, 3, 131066, 196609, 3, 65530, 196609, 3, -6, 196609, 3, -65542, 196609, 3, -131078, 196609, 3, -131077, 196609, 2, -196608, 196609, 2, -65535, 196609, 2, -65541, 131073, 2, -5, 131073, 2, -3, 1, 2, -1, 1, 0, 65538, 131073, 2, 131074, 131073, 3, 65535, 1, 2, 131070, 131073, 2, 196606, 1, 3, 196603, 131073, 3, 4, 131073, 2, -65532, 131073, 2, 65534, 131073, 0, 65536, 196609, 0, 2, 196609, 0, -131068, 196609, 0, 262142, 196609, 3, 65531, 1, 3, 262139, 196609, 3, 1, 1, 3, 131071, 1, 3, 196610, 196609, 3, 65540, 131073, 3, -131072, 1, 3, -65537, 196609, 0, 131067, 65537, 2, -65539, 65537, 2, 196611, 196609, 3, 196612, 196609, 3, 196613, 196609, 3, 262140, 196609, 3, 262141, 196609, 3, -65538, 65537, 0, -4, 131073, 2, -65540, 131073, 2, -131076, 65537, 2, -2, 1, 0, -131075, 65537, 1, -131074, 65537, 1, -131073, 196609, 1, 65532, 1, 1, 65533, 1, 1, 131069, 196609, 1, 196605, 196609, 1, 196604, 65537, 3, 131068, 65537, 1, 196607, 196609, 1, 262143, 196609, 3, 196608, 196609, 3, 131072, 1, 3, 65537, 196609, 2, 131073, 131073, 1, 196609, 196609, 3, -65536, 196609, 0, 0, 131073, 1, -196607, 65537, 2, -131071, 1, 1, -65534, 1, 3, -65533, 131073, 0, 3, 131073, 2, 65539, 131073, 2, 131075, 1, 3, 131076, 196609, 1, 131077, 196609, 3, 65541, 196609, 3, 5, 196609, 3, -131069, 65537, 0, -131070, 65537, 0, -196606, 65537, 1, -196605, 65537, 1, -196604, 196609, 1, -131067, 196609, 3, -65531, 196609, 3, -196603, 196609, 3)
+
+[node name="Bird" parent="." unique_id=158178759 node_paths=PackedStringArray("start_marker") instance=ExtResource("3_5utn1")]
+start_marker = NodePath("../start")
+
+[node name="player" parent="." unique_id=699692971 instance=ExtResource("2_5utn1")]
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1356127536]
+zoom = Vector2(3, 3)
+limit_left = -333
+limit_top = -210
+limit_right = 322
+limit_bottom = 199
+position_smoothing_enabled = true
+position_smoothing_speed = 3.0
+
+[node name="markers" type="Node2D" parent="." unique_id=1901389160]
+
+[node name="Marker2D" type="Marker2D" parent="markers" unique_id=1928517343]
+
+[node name="Marker2D2" type="Marker2D" parent="markers" unique_id=896737843]
+position = Vector2(-137, -76)
+
+[node name="Marker2D3" type="Marker2D" parent="markers" unique_id=1190594661]
+position = Vector2(100, -109)
+
+[node name="Marker2D4" type="Marker2D" parent="markers" unique_id=1363130836]
+position = Vector2(90, 156)
+
+[node name="Marker2D5" type="Marker2D" parent="markers" unique_id=136731672]
+position = Vector2(-282, 97)
+
+[node name="Marker2D6" type="Marker2D" parent="markers" unique_id=1974521973]
+position = Vector2(-289, -158)
+
+[node name="start" type="Marker2D" parent="." unique_id=142192154]
+position = Vector2(0, -324)
+
+[node name="hud" parent="." unique_id=1114278391 instance=ExtResource("4_2yc3t")]
+
+[node name="ColorRect" type="ColorRect" parent="hud" unique_id=1188027899]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -32.0
+offset_right = 118.0
+offset_bottom = -5.0
+grow_vertical = 0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="Label" type="Label" parent="hud/ColorRect" unique_id=1497249288]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "state: 0"
+horizontal_alignment = 1
+vertical_alignment = 1

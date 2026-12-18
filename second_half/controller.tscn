@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://dqp0j7hxtwljk"]
+
+[ext_resource type="Script" uid="uid://b7umkhv313ffh" path="res://second_half/controller.gd" id="1_rxua4"]
+
+[node name="controller" type="CanvasLayer" unique_id=965331867]
+script = ExtResource("1_rxua4")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1198804973]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=533890204]
+layout_mode = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/HBoxContainer" unique_id=1322423197]
+custom_minimum_size = Vector2(190, 190)
+layout_mode = 2
+size_flags_horizontal = 2
+color = Color(1, 1, 1, 0.27450982)
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/HBoxContainer/ColorRect" unique_id=1925979931]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="action" type="Button" parent="MarginContainer/HBoxContainer/ColorRect/CenterContainer" unique_id=1033058773]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0.54901963)
+theme_override_font_sizes/font_size = 60
+text = "F"
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/HBoxContainer" unique_id=154312410]
+custom_minimum_size = Vector2(190, 190)
+layout_mode = 2
+size_flags_horizontal = 10
+color = Color(1, 1, 1, 0.27450982)
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/ColorRect2" unique_id=320149251]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer" unique_id=1900427987]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer" unique_id=666174781]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=662510823]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.0627451)
+
+[node name="up" type="Button" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=900819910]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=254755774]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.0627451)
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer" unique_id=394959930]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="left" type="Button" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=570992081]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1542312670]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.0627451)
+
+[node name="right" type="Button" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1154350236]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer" unique_id=1275779837]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1451385438]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.0627451)
+
+[node name="down" type="Button" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=2037369771]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="ColorRect5" type="ColorRect" parent="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=478720124]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.0627451)
+
+[connection signal="button_down" from="MarginContainer/HBoxContainer/ColorRect/CenterContainer/action" to="." method="_on_action_button_down"]
+[connection signal="button_up" from="MarginContainer/HBoxContainer/ColorRect/CenterContainer/action" to="." method="_on_action_button_up"]
+[connection signal="button_down" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer/up" to="." method="_on_up_button_down"]
+[connection signal="button_up" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer/up" to="." method="_on_up_button_up"]
+[connection signal="button_down" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2/left" to="." method="_on_left_button_down"]
+[connection signal="button_up" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2/left" to="." method="_on_left_button_up"]
+[connection signal="button_down" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2/right" to="." method="_on_right_button_down"]
+[connection signal="button_up" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer2/right" to="." method="_on_right_button_up"]
+[connection signal="button_down" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer3/down" to="." method="_on_down_button_down"]
+[connection signal="button_up" from="MarginContainer/HBoxContainer/ColorRect2/MarginContainer/VBoxContainer/HBoxContainer3/down" to="." method="_on_down_button_up"]

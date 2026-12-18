@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://bftiw7elp6dbl"]
+
+[ext_resource type="Script" uid="uid://c485bvcjkl6ut" path="res://scripts/hud.gd" id="1_5ysmq"]
+[ext_resource type="Texture2D" uid="uid://tq1ji86b0hfe" path="res://img/template.png" id="2_6fi6k"]
+[ext_resource type="FontFile" uid="uid://tddb1vqm3ffx" path="res://assets/kom-post.ttf" id="3_uo2fv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqba7"]
+atlas = ExtResource("2_6fi6k")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp1wb"]
+atlas = ExtResource("2_6fi6k")
+region = Rect2(128, 0, 64, 64)
+
+[node name="hud" type="CanvasLayer" unique_id=1114278391]
+script = ExtResource("1_5ysmq")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1549140083]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="exit" type="TextureButton" parent="MarginContainer" unique_id=20985066]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture_normal = SubResource("AtlasTexture_vqba7")
+texture_pressed = SubResource("AtlasTexture_hp1wb")
+texture_hover = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label" type="Label" parent="MarginContainer/exit" unique_id=1022305603]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -13.0
+offset_top = -20.0
+offset_right = 14.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_uo2fv")
+theme_override_font_sizes/font_size = 45
+text = "x"
+
+[node name="reset" type="TextureButton" parent="MarginContainer" unique_id=1523154670]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture_normal = SubResource("AtlasTexture_vqba7")
+texture_pressed = SubResource("AtlasTexture_hp1wb")
+texture_hover = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label2" type="Label" parent="MarginContainer/reset" unique_id=961520015]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = -31.0
+offset_right = 16.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_uo2fv")
+theme_override_font_sizes/font_size = 40
+text = "↻"
+
+[node name="show_diagram" type="TextureButton" parent="MarginContainer" unique_id=641068110]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+texture_normal = SubResource("AtlasTexture_vqba7")
+texture_pressed = SubResource("AtlasTexture_hp1wb")
+texture_hover = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label2" type="Label" parent="MarginContainer/show_diagram" unique_id=853432073]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -9.0
+offset_right = 19.0
+offset_bottom = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_uo2fv")
+theme_override_font_sizes/font_size = 23
+text = "📈"
+
+[node name="diagram" type="NinePatchRect" parent="." unique_id=1305409824]
+texture_filter = 1
+custom_minimum_size = Vector2(900, 600)
+custom_maximum_size = Vector2(900, 600)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -300.0
+offset_right = 400.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6fi6k")
+region_rect = Rect2(63, 192, 65, 64)
+patch_margin_left = 13
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="MarginContainer" type="MarginContainer" parent="diagram" unique_id=1246070207]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="diagram_texture" type="TextureRect" parent="diagram/MarginContainer" unique_id=1317463050]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="pressed" from="MarginContainer/exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="MarginContainer/reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="MarginContainer/show_diagram" to="." method="_on_show_diagram_pressed"]

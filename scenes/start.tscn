@@ -1,0 +1,561 @@
+[gd_scene format=3 uid="uid://2pusrpn6kr60"]
+
+[ext_resource type="Script" uid="uid://dnvwgbjts6qbx" path="res://scripts/start.gd" id="1_kdmts"]
+[ext_resource type="PackedScene" uid="uid://c7dclychy2f4k" path="res://scenes/tiles.tscn" id="1_u80x2"]
+[ext_resource type="Texture2D" uid="uid://tq1ji86b0hfe" path="res://img/template.png" id="2_bodal"]
+[ext_resource type="FontFile" uid="uid://tddb1vqm3ffx" path="res://assets/kom-post.ttf" id="3_bodal"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp1wb"]
+atlas = ExtResource("2_bodal")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtt3n"]
+atlas = ExtResource("2_bodal")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqw3v"]
+atlas = ExtResource("2_bodal")
+region = Rect2(0, 128, 64, 64)
+
+[node name="start" type="Node2D" unique_id=186344364]
+script = ExtResource("1_kdmts")
+
+[node name="tiles" parent="." unique_id=1656870880 instance=ExtResource("1_u80x2")]
+layer_0/tile_data = PackedInt32Array(131068, 1, 3, 65539, 131073, 1, -65533, 131073, 0, 3, 131073, 0, 65538, 1, 1, 65537, 1, 1, 65536, 1, 1, 131071, 1, 1, 131070, 1, 1, 131069, 1, 1, -4, 1, 2, 65532, 1, 2, -3, 1, 0, -2, 1, 0, -1, 1, 0, -65536, 1, 0, -65535, 1, 0, -65534, 1, 0, 2, 1, 0, 1, 1, 0, 0, 1, 0, 65535, 1, 0, 65534, 1, 0, 65533, 1, 0, -196604, 196609, 3, -131068, 196609, 3, -65532, 196609, 3, 4, 196609, 3, 65540, 196609, 3, 131076, 196609, 3, 131075, 196609, 3, 131074, 196609, 3, 131073, 196609, 3, 131072, 196609, 3, 196607, 196609, 3, 196606, 196609, 3, 196605, 196609, 3, 196604, 196609, 3, 196603, 196609, 3, 131067, 196609, 3, 65531, 196609, 3, -5, 196609, 3, -65541, 196609, 3, -131077, 196609, 3, -196613, 196609, 3, -196612, 196609, 3, -196611, 196609, 3, -196610, 196609, 3, -196609, 196609, 3, -262144, 196609, 3, -262143, 196609, 3, -262142, 196609, 3, -262141, 196609, 3, -262140, 196609, 3, -65540, 1, 2, -131069, 131073, 0, -131075, 65537, 0, -131074, 65537, 0, -131073, 65537, 0, -196608, 65537, 0, -196607, 65537, 0, -196606, 65537, 0, -131070, 1, 0, -131071, 1, 0, -131072, 1, 0, -65537, 1, 0, -65538, 1, 0, -65539, 1, 0, -196605, 196609, 0, -131076, 65537, 2)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=798592173]
+position = Vector2(0, -35)
+zoom = Vector2(1.9, 1.9)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2054495286]
+texture_filter = 1
+offset_left = -212.0
+offset_top = -160.0
+offset_right = 638.0
+offset_bottom = 340.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_bodal")
+region_rect = Rect2(64, 0, 64, 64)
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect" unique_id=243486957]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 60
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/MarginContainer" unique_id=395676031]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer" unique_id=848599669]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 50
+text = "крутейшие лабы по илиии"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/MarginContainer/VBoxContainer" unique_id=1667198959]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 75
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=748424933]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=419872735]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 30
+text = "(1)"
+horizontal_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1799313044]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="Button" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1033574207]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button" unique_id=1901156252]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.4392157, 0.49803922, 0.4745098, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№1"
+
+[node name="Button2" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1514603735]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button2" unique_id=1075616979]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№2"
+
+[node name="Button3" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1605295518]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button3" unique_id=1213767842]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№3"
+
+[node name="Button4" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1393848243]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button4" unique_id=1483469248]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.4392157, 0.49803922, 0.4745098, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№4"
+
+[node name="Button5" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=2115480796]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button5" unique_id=1339600697]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№5"
+
+[node name="Button6" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=777964032]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button6" unique_id=1660523679]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№6"
+
+[node name="Button7" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1473611035]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button7" unique_id=775539986]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№7"
+
+[node name="Button8" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=1980308105]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button8" unique_id=1599063195]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№8"
+
+[node name="Button9" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer" unique_id=846883222]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_hp1wb")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button9" unique_id=1987061849]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.4392157, 0.49803922, 0.4745098, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№9"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=201332399]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=95268094]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.37254903, 0.2627451, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 30
+text = "(2)"
+horizontal_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=1965950058]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="Button1" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=1119894651]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button1" unique_id=591156741]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№1"
+
+[node name="Button2" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=1274979020]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button2" unique_id=243313034]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№2"
+
+[node name="Button3" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=933660686]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button3" unique_id=1736251125]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№3"
+
+[node name="Button4" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=91456086]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button4" unique_id=1127156035]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№4"
+
+[node name="Button5" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=1404286824]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button5" unique_id=1554345977]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№5"
+
+[node name="Button6" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=505452244]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button6" unique_id=1534414615]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№6"
+
+[node name="Button7" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=967037924]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button7" unique_id=1663333996]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№7"
+
+[node name="Button8" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=1272078784]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button8" unique_id=175115667]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№8"
+
+[node name="Button9" type="TextureButton" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer" unique_id=246160809]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_vtt3n")
+texture_pressed = SubResource("AtlasTexture_rqw3v")
+texture_hover = SubResource("AtlasTexture_rqw3v")
+
+[node name="Label" type="Label" parent="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button9" unique_id=413404623]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.5
+offset_top = -14.0
+offset_right = 17.5
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21568628, 0.15294118, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("3_bodal")
+theme_override_font_sizes/font_size = 26
+text = "№9"
+
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/GridContainer/Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button1" to="." method="_on_button_1_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button2" to="." method="_on_button_22_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button3" to="." method="_on_button_23_pressed"]
+[connection signal="pressed" from="NinePatchRect/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/GridContainer/Button9" to="." method="_on_button_92_pressed"]

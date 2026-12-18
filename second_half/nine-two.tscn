@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dm5u8wor8puef"]
+
+[ext_resource type="Script" uid="uid://dyq7r04xjdqoq" path="res://second_half/nine-two.gd" id="1_euttu"]
+[ext_resource type="PackedScene" uid="uid://c7dclychy2f4k" path="res://scenes/tiles.tscn" id="3_e5kgu"]
+[ext_resource type="PackedScene" uid="uid://bppt07e07my1l" path="res://scenes/player.tscn" id="4_4frn3"]
+[ext_resource type="PackedScene" uid="uid://c3jhv3t5cfqtd" path="res://scenes/npc2.tscn" id="5_disne"]
+[ext_resource type="Script" uid="uid://f4t2w4vxt5nl" path="res://second_half/npc92.gd" id="5_mmwmr"]
+[ext_resource type="PackedScene" uid="uid://b5shr0nd4uhje" path="res://scenes/drop.tscn" id="6_wt5a1"]
+[ext_resource type="PackedScene" uid="uid://bftiw7elp6dbl" path="res://scenes/hud.tscn" id="7_nirhp"]
+
+[node name="First" type="Node2D" unique_id=1987714339]
+script = ExtResource("1_euttu")
+
+[node name="tiles" parent="." unique_id=1656870880 instance=ExtResource("3_e5kgu")]
+layer_0/tile_data = PackedInt32Array(65535, 1, 0, -1, 1, 0, -65536, 1, 0, 0, 1, 0, -131071, 1, 0, -131072, 1, 0, -65537, 1, 0, -65538, 1, 0, -2, 1, 0, 65534, 1, 0, 131070, 1, 0, 131071, 1, 0, 65536, 1, 0, 65537, 1, 0, 1, 1, 0, -65535, 1, 0, -65539, 1, 2, -3, 1, 2, 65533, 1, 2, 131069, 1, 2, 196606, 1, 1, 196607, 1, 1, 131072, 1, 1, 131073, 1, 1, 65538, 131073, 0, 2, 131073, 0, -65534, 131073, 0, -131070, 131073, 0, -131074, 65537, 0, -131073, 65537, 0, -196608, 65537, 0, -196607, 65537, 0, 131074, 131073, 1, 196605, 1, 3, -196606, 196609, 0, -131075, 65537, 2, -131076, 196609, 3, -65540, 196609, 3, -4, 196609, 3, 65532, 196609, 3, 131068, 196609, 3, 196604, 196609, 3, -196605, 196609, 3, -131069, 196609, 3, -65533, 196609, 3, 3, 196609, 3, 65539, 196609, 3, 131075, 196609, 3, 262140, 196609, 3, 262141, 196609, 3, 262142, 196609, 3, 262143, 196609, 3, 196608, 196609, 3, 196609, 196609, 3, 196610, 196609, 3, 196611, 196609, 3, -196612, 196609, 3, -196611, 196609, 3, -196610, 196609, 3, -196609, 196609, 3, -262144, 196609, 3, -262143, 196609, 3, -262142, 196609, 3, -262141, 196609, 3)
+
+[node name="player" parent="." unique_id=699692971 instance=ExtResource("4_4frn3")]
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1050869608]
+zoom = Vector2(5, 5)
+limit_left = -255
+limit_top = -255
+limit_right = 255
+limit_bottom = 255
+position_smoothing_enabled = true
+position_smoothing_speed = 3.0
+
+[node name="Npc" parent="." unique_id=1377202781 node_paths=PackedStringArray("player") instance=ExtResource("5_disne")]
+position = Vector2(-50, -54)
+script = ExtResource("5_mmwmr")
+player = NodePath("../player")
+
+[node name="spots" type="Node2D" parent="." unique_id=733082497]
+
+[node name="mark1" type="Marker2D" parent="spots" unique_id=1228106698]
+position = Vector2(-112, -114)
+
+[node name="mark2" type="Marker2D" parent="spots" unique_id=953320341]
+position = Vector2(110, -134)
+
+[node name="mark3" type="Marker2D" parent="spots" unique_id=1741124747]
+position = Vector2(-56, 41)
+
+[node name="mark4" type="Marker2D" parent="spots" unique_id=1898016875]
+position = Vector2(124, 86)
+
+[node name="mark5" type="Marker2D" parent="spots" unique_id=1897009425]
+position = Vector2(-131, 135)
+
+[node name="Drop" parent="." unique_id=1014138839 instance=ExtResource("6_wt5a1")]
+position = Vector2(-130, 17)
+my_name = "an acorn"
+
+[node name="Drop2" parent="." unique_id=1159163850 instance=ExtResource("6_wt5a1")]
+position = Vector2(-30, 95)
+my_name = "a berry"
+
+[node name="Drop3" parent="." unique_id=1288588138 instance=ExtResource("6_wt5a1")]
+position = Vector2(49, 144)
+my_name = "some raf"
+
+[node name="Drop4" parent="." unique_id=1006307728 instance=ExtResource("6_wt5a1")]
+position = Vector2(130, -10)
+my_name = "a leaf"
+
+[node name="Drop5" parent="." unique_id=890711909 instance=ExtResource("6_wt5a1")]
+position = Vector2(16, -125)
+my_name = "a flower"
+
+[node name="Drop6" parent="." unique_id=1702051637 instance=ExtResource("6_wt5a1")]
+position = Vector2(45, -49)
+my_name = "a stick"
+
+[node name="mark6" type="Marker2D" parent="." unique_id=886708220]
+position = Vector2(266, -277)
+
+[node name="hud" parent="." unique_id=1114278391 instance=ExtResource("7_nirhp")]

@@ -1,0 +1,37 @@
+extends CanvasLayer
+
+func _on_action_button_down():
+	var ev = InputEventAction.new()
+	ev.action = "ui_select"
+	ev.pressed = true
+	Input.parse_input_event(ev)
+
+func _on_action_button_up():
+	var ev = InputEventAction.new()
+	ev.action = "ui_select"
+	ev.pressed = false
+	Input.parse_input_event(ev)
+
+func _on_up_button_down():
+	Input.action_press("ui_up")
+
+func _on_up_button_up():
+	Input.action_release("ui_up")
+
+func _on_left_button_down():
+	Input.action_press("ui_left")
+
+func _on_left_button_up():
+	Input.action_release("ui_left")
+
+func _on_right_button_down():
+	Input.action_press("ui_right")
+
+func _on_right_button_up():
+	Input.action_release("ui_right")
+
+func _on_down_button_down():
+	Input.action_press("ui_down")
+
+func _on_down_button_up():
+	Input.action_release("ui_down")

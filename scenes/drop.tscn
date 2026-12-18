@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://b5shr0nd4uhje"]
+
+[ext_resource type="Script" uid="uid://c6d05mtyjqhvx" path="res://scripts/drop.gd" id="1_n3sop"]
+[ext_resource type="Texture2D" uid="uid://qf3swu5gorgt" path="res://img/acorn_texture.png" id="2_8i0xm"]
+[ext_resource type="Texture2D" uid="uid://v2rhdueehbfu" path="res://img/raf_texture.png" id="3_y6dh6"]
+[ext_resource type="Texture2D" uid="uid://1r70p6i8cln0" path="res://img/leaf_texture.png" id="4_72uk4"]
+[ext_resource type="Texture2D" uid="uid://dg142ykggh20b" path="res://img/flower_texture.png" id="5_b2b18"]
+[ext_resource type="Texture2D" uid="uid://c8s5r01n7qo8" path="res://img/stick_texture.png" id="6_7e686"]
+[ext_resource type="Texture2D" uid="uid://dhrxwqc1dh1in" path="res://img/berry_texture.png" id="7_cxi55"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vqba7"]
+radius = 6.0
+
+[node name="Drop" type="Node2D" unique_id=1014138839]
+script = ExtResource("1_n3sop")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2070318684]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=190945327]
+shape = SubResource("CircleShape2D_vqba7")
+
+[node name="sprites" type="Node2D" parent="." unique_id=167308462]
+
+[node name="acorn" type="Sprite2D" parent="sprites" unique_id=1481018555]
+visible = false
+texture_filter = 1
+texture = ExtResource("2_8i0xm")
+
+[node name="raf" type="Sprite2D" parent="sprites" unique_id=951868693]
+visible = false
+texture_filter = 1
+texture = ExtResource("3_y6dh6")
+
+[node name="leaf" type="Sprite2D" parent="sprites" unique_id=177589111]
+visible = false
+texture_filter = 1
+texture = ExtResource("4_72uk4")
+
+[node name="flower" type="Sprite2D" parent="sprites" unique_id=1539774563]
+visible = false
+texture_filter = 1
+texture = ExtResource("5_b2b18")
+
+[node name="stick" type="Sprite2D" parent="sprites" unique_id=622316501]
+visible = false
+texture_filter = 1
+texture = ExtResource("6_7e686")
+
+[node name="berry" type="Sprite2D" parent="sprites" unique_id=1371099729]
+visible = false
+texture_filter = 1
+texture = ExtResource("7_cxi55")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
